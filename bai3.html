@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+<script>
+    function soSanhvaTinhtong(a, b) {
+        if (a > b) {
+            alert("Số thứ 1 lớn hơn số thứ 2");
+        } else {
+            return a + b;
+        }
+    }
+
+    let so1 = Number(prompt("Nhập số thứ 1: "));
+    let so2 = Number(prompt("Nhập số thu 2: "));
+
+    let ketQua = soSanhvaTinhtong(so1, so2);
+
+    if (ketQua !== undefined) {
+        document.write("Tổng của " + so1 + " và " + so2 + " là: " + ketQua);
+    }
+</script>
+</body>
+</html>
